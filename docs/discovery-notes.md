@@ -1,7 +1,7 @@
 # Visual Reaction Finder — Discovery Notes
 
 Living requirements summary maintained during product discovery.
-Status: **Discovery in progress** — no implementation until the consolidated PRD is approved.
+Status: **Discovery in progress** (phases 1–3 of ~9 done) — no implementation until the consolidated PRD is approved.
 
 Legend: ✅ Confirmed · 🔶 Assumption (to validate) · ⚠️ Risk / platform limit · ❓ Open question
 
@@ -55,14 +55,29 @@ dialogues) are a secondary, optional bridge.
 | ✅ | Optional word search wanted as a shortcut (Tanglish words, film dialogues, English); visual browsing stays primary. |
 | ✅ | No tone/safety filtering needed — the user judges what suits each chat. |
 
+### Phase 3 — Category C: Emotion taxonomy and navigation
+
+| | Finding |
+|---|---|
+| ✅ | **Feeling-first mental model.** In two card-sort tests the user picked the feeling tile first (Sirippu for a sarcastic laugh; Awkward for "pretending all is normal"). The earlier intent-first hypothesis is rejected. |
+| ✅ | Social nuance (sarcastic, holding back, pretending…) lives at **level 2** as shades of a feeling. |
+| ✅ | Grid: **4 columns × 3 rows (12 tiles)** plus a recents row. |
+| ✅ | Depth: **feeling → shade → results**; a level 3 appears only where a shade is too broad. Tap budget: 1 (switch in) + 3. |
+| ✅ | When nothing fits: a **"Close, not quite"** button shows neighbouring/similar reactions. (Standard Back navigation is assumed; detailed in Category H.) |
+| ✅ | Tile visuals: **emoji for level-1 feelings; real sticker/GIF stills for level-2 shades**. |
+| ✅ | Results layout: **emoji row on top + Stickers / GIFs tabs** below. |
+| ✅ | Tamil film-dialogue reactions appear **both** inside the matching feeling **and** in a dedicated Dialogues tile. |
+| 🔶 | Consequence: the taxonomy is a **polyhierarchy** — one reaction can live under several parents. Mixed emotions use the same rule (listed under each feeling). |
+
 ---
 
 ## 3. Working assumptions
 
 | | Assumption |
 |---|---|
-| 🔶 | Recents/favourites on the first screen → 1-tap reuse; new reactions in 3 taps; rare ones in 4. |
-| 🔶 | Taxonomy needs an "intent / social move" dimension (tease, disbelieve, judge…), not only basic emotions. |
+| 🔶 | Recents/favourites on the first screen → 1-tap reuse; new reactions in 3 taps (+1 to switch in); rare ones in 4. |
+| ~~🔶~~ | ~~Taxonomy needs an "intent / social move" dimension at the top level.~~ Rejected in Phase 3 — intent becomes level-2 shades. |
+| 🔶 | English search keywords for GIF/sticker providers are a curated mapping per shade (no AI needed), hidden from the user. |
 | 🔶 | Tanglish spelling varies (nakkal / nakal / nakkall), so search needs fuzzy matching and multiple spellings per term. |
 | 🔶 | Because Tamil is typed in Tanglish, the in-keyboard search box only needs a simple Latin-letter layout (no Tamil-script input). |
 
@@ -85,7 +100,7 @@ dialogues) are a secondary, optional bridge.
 
 ## 5. Open questions (next phases)
 
-- ❓ Category C: first-screen organisation (feeling vs intent vs situation), grid size, tile visuals, depth, "none of these" behaviour, mixed emotions.
+- ❓ Category C follow-up: validate a draft list of the 12 level-1 feelings.
 - ❓ Category D: Tanglish label style, film-dialogue aliases, other languages later.
 - ❓ Categories E–G: emoji grouping, sticker sources (own collection import?), GIF provider choice under zero cost.
 - ❓ Categories H–M: keyboard layout, cross-platform, design, intelligence, privacy/offline, MVP scope.
@@ -100,3 +115,6 @@ dialogues) are a secondary, optional bridge.
 | 2026-12-16 | Zero-cost constraint: no paid services, no store fees. |
 | 2026-12-16 | Tamil labels and search in Tanglish. |
 | 2026-12-16 | No tone/safety filter in scope. |
+| 2026-12-16 | Feeling-first taxonomy; 4×3 grid; feeling → shade → results (optional level 3). |
+| 2026-12-16 | Emoji tiles at level 1, real image tiles at level 2; results = emoji row + Stickers/GIFs tabs. |
+| 2026-12-16 | "Close, not quite" alternatives button; dialogue reactions placed in both feeling and Dialogues tile. |
