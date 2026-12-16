@@ -1,7 +1,7 @@
 # Visual Reaction Finder — Discovery Notes
 
 Living requirements summary maintained during product discovery.
-Status: **Discovery in progress** (Categories A–H done; I–M remaining) — no implementation until the consolidated PRD is approved.
+Status: **Discovery complete** (Categories A–M). Consolidated requirements: [`docs/PRD.md`](PRD.md) — awaiting user approval; no implementation before approval.
 
 Legend: ✅ Confirmed · 🔶 Assumption (to validate) · ⚠️ Risk / platform limit · ❓ Open question · ⏭️ Deferred (after v1)
 
@@ -117,6 +117,32 @@ dialogues) typed into an optional search box are a secondary bridge.
 | ✅ | **Two-handed, portrait** use. No special one-handed mode or landscape layout in v1. |
 | 🔶 | Top bar: Back, breadcrumb (e.g. *Laughing › Sarcastic laugh*), Search, Return-to-typing-keyboard. |
 
+### Phase 9 — Category I: Platforms
+
+| | Finding |
+|---|---|
+| ✅ | Test phone: **Xiaomi / Redmi / POCO (HyperOS), Android 14+**. |
+| ✅ | Install path: **download the APK from GitHub** (built free by GitHub Actions). |
+| ✅ | **Android only for now**; Windows and iPhone undecided. iPhone conflicts with zero cost (Mac + 7-day installs, or $99/year). |
+
+### Phase 10 — Categories J & K: Visual design and intelligence
+
+| | Finding |
+|---|---|
+| ✅ | Style: **clean & neutral** (uniform tiles). |
+| ✅ | Theme: **follows the phone's light/dark setting**. |
+| ✅ | Feedback: **quick slide between levels, light vibration on tap, tile press highlight** — each toggleable in settings. |
+| ✅ | **No AI in v1**; keep the design open to explore AI later. |
+
+### Phase 11 — Categories L & M: Privacy, data and scope
+
+| | Finding |
+|---|---|
+| ✅ | **Nothing leaves the phone** except GIF/sticker search words to GIPHY. No crash reports or analytics; a local log the user may share manually. |
+| ✅ | GIPHY key: the user **pastes it into the app** on first run. |
+| ✅ | **Dialogues tile stays in v1** as a shortcut to equivalent global reactions. |
+| ✅ | First milestone: **phone test** (WhatsApp/Instagram insertion on the Xiaomi) before building the full v1. |
+
 ---
 
 ## 3. Draft first screen (validated by the user)
@@ -187,13 +213,10 @@ Developer verification — android-developers.googleblog.com/2026/03/android-dev
 
 ---
 
-## 6. Open questions (remaining phases)
+## 6. Open questions
 
-- ❓ Category I: test phone, how the app is built/installed, next platform (Windows / iPhone) and its cost implications.
-- ❓ Category J: visual style, colours, light/dark mode, animation, empty/loading states.
-- ❓ Category K: confirm no AI in v1 (taxonomy-driven), future intelligence ideas.
-- ❓ Category L: on-device data, offline behaviour, caching, API-key handling.
-- ❓ Category M: MVP cut-line and roadmap confirmation.
+All discovery categories are answered. Remaining assumptions and device-dependent questions are
+tracked in the PRD's register (`docs/PRD.md`, section 19).
 
 ---
 
@@ -212,3 +235,6 @@ Developer verification — android-developers.googleblog.com/2026/03/android-dev
 | 2026-12-16 | Stickers from online sources only (no import). Tenor unavailable → GIPHY primary, KLIPY backup. |
 | 2026-12-16 | GIFs always animate; tap inserts, long-press previews; global content OK for v1; learning features deferred; Recent row in v1. |
 | 2026-12-16 | Keyboard ~15–20% taller than Gboard; stays open after sending; portrait, two-handed. |
+| 2026-12-16 | Android only (Xiaomi HyperOS, Android 14+); APK via GitHub; Windows/iPhone undecided. |
+| 2026-12-16 | Clean neutral style; system light/dark; toggleable slide/vibration/press feedback; no AI in v1. |
+| 2026-12-16 | Only GIPHY search words leave the phone; key pasted in app; Dialogues kept as shortcut; start with a phone test. |
